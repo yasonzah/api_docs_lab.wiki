@@ -27,8 +27,13 @@ As a developer, using Stripe API can help with the following:
 - ...
 - 
 
+### Balance
 
+You can use the balance request to find out what the amount is available on the CC
 
+GET operation is possible only for the following request. 
+End-point is:  
+`{{baseUrl}}/v1/balance`
 
 
 
