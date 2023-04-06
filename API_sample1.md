@@ -31,9 +31,37 @@ As a developer, using Stripe API can help with the following:
 
 You can use the balance request to find out what the amount is available on the CC
 
-GET operation is possible only for the following request. 
+`GET` operation is possible only for the following request. 
 End-point is:  
 `{{baseUrl}}/v1/balance`
+
+Responses will return standard code
+
+Response Code `200 OK`: 
+
+`{
+    "object": "balance",
+    "available": [
+        {
+            "amount": 0,
+            "currency": "eur",
+            "source_types": {
+                "card": 0
+            }
+        }
+    ],
+    "livemode": false,
+    "pending": [
+        {
+            "amount": 0,
+            "currency": "eur",
+            "source_types": {
+                "card": 0
+            }
+        }
+    ]
+}`
+
 
 
 
